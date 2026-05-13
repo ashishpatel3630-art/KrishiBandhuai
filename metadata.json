@@ -1,0 +1,6 @@
+{
+  "name": "Krishi Bandhu AI",
+  "description": "Premium AI-powered agriculture platform for Indian farmers with voice assistant, disease detection, weather advice, and mandi prices.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": []
+}
